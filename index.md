@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+My name is Tyler Barber and I am a Civil Engineering student at Cornell University. I enjoy studying how we build and scale cities for future resiliency, whether that be from climate change, population growth, or other economic drivers. I am particularly interested in building transit oriented development and public transportation networks as a means of improving quality of live and driving socioeconomic mobility. 
