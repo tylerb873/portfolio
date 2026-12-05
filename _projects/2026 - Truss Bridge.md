@@ -42,7 +42,7 @@ Three alternative truss configurations were considered: a Warren-like truss, a P
 
 Each configuration was evaluated based on its geometry, number of members and joints, static determinacy, and total member length.
 
-![Truss Geometry and Joint Loading](../assets/images/Truss%20Geometry%20and%20Joint%20Loading.png)
+![Truss Configuration Comparison](../assets/images/Truss-comparison.png)
 
 The Warren truss was ultimately selected because it required the fewest structural members and joints and had the shortest total member length. This provided a promising starting point for minimizing material usage and calculation complexity.
 
@@ -52,7 +52,7 @@ The selected Warren truss (design #1) consisted of nine joints and fifteen membe
 
 The total pedestrian load of 30 kN was distributed equally between the two longitudinal trusses, resulting in a distributed load of 1.25 kN/m per truss. This distributed load was converted into equivalent concentrated loads based on the tributary length associated with each joint.
 
-![Truss Geometry and Joint Loading](../assets/images/Geometry-and-loading.png)
+![Truss Geometry and Joint Loading](../assets/images/Truss%20Geometry%20and%20Joint%20Loading.png)
 
 Using the equations of static equilibrium, the initial vertical support reactions were calculated to be 7.5 kN at each support.
 
