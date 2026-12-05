@@ -1,7 +1,7 @@
 ---
-title: ENGRD 2020 - Pedestrian Truss Bridge Design and Optimization
-description: Structural analysis and material optimization of a 12-meter steel pedestrian truss bridge spanning a gorge in Ithaca, NY.
-technologies:
+Title: ENGRD 2020 - Pedestrian Truss Bridge Design and Optimization
+Description: Structural analysis and material optimization of a 12-meter steel pedestrian truss bridge spanning a gorge in Ithaca, NY.
+Technologies:
   - Structural Analysis
   - Google Sheets
   - Engineering Design
