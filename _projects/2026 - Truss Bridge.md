@@ -126,13 +126,13 @@ Following the structural analysis and cross-sectional optimization, a member siz
 
 The final member sizing guide identifies the selected cross-sectional dimensions for each structural member based on the results of the optimization process.
 
-![Member Sizing Guide](../assets/images/Sizing-guide.png)
+![Final Member Sizing Guide](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Final%20Member%20Sizing%20Guide.png)
 
 ### Final Design - Cross Section and Elevation
 
 The final dimensioned drawings illustrate the cross section and elevation of the proposed Warren truss pedestrian bridge, communicating the overall geometry, structural configuration, and dimensions of the optimized design.
 
-![Final Dimensioned Drawings](../assets/images/Final-drawings.png)
+[View Final Dimensioned Drawings (PDF)](https://github.com/tylerb873/portfolio/blob/main/assets/images/Final%20Design%20-%20Elevation%20and%20Cross-Section.pdf)
 
 ## Conclusion
 
