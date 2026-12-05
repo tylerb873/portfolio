@@ -12,9 +12,10 @@ featured: true
 
 ## Project Overview
 
-This project was completed as part of ENGRD 2020: Statics and Mechanics of Solids at Cornell University. The objective was to design a lightweight pedestrian bridge that satisfies prescribed structural strength, stability, and serviceability requirements while minimizing material usage.
+This project was completed as part of ENGRD 2020: Statics and Mechanics of Solids. The purpose was to design a lightweight pedestrian bridge that satisfies prescribed structural strength, stability, and serviceability requirements while minimizing material usage.
 
 ### Handwritten Engineering Calculations
+The entirety of this bridge was designed step by step in the document below. Explanations and implications of work was included in the GitHub for readability. Please refer to this document for more specifics. 
 
 [View Handwritten Calculations](../assets/images/ENGRD%202020%20STATICS%20%2819%29.pdf)
 
@@ -38,17 +39,17 @@ The bridge was modeled as two identical longitudinal, planar, pin-jointed trusse
 
 ## Conceptual Design and Truss Selection
 
-Three alternative truss configurations were considered: a Warren truss, a Pratt truss, and a Bailey-inspired truss.
+Three alternative truss configurations were considered: a Warren-like truss, a Pratt-like truss, and a Bailey-inspired truss (Modern Structures shout out).
 
 Each configuration was evaluated based on its geometry, number of members and joints, static determinacy, and total member length.
 
 ![Truss Configuration Comparison](../assets/images/Truss-comparison.png)
 
-The Warren truss was ultimately selected because it required the fewest structural members and joints and had the shortest total member length. This provided a promising starting point for minimizing material usage and construction complexity.
+The Warren truss was ultimately selected because it required the fewest structural members and joints and had the shortest total member length. This provided a promising starting point for minimizing material usage and calculation complexity.
 
 ## Structural Analysis
 
-The selected Warren truss consisted of nine joints and fifteen members, with an overall span of 12 meters and a height of 2.5 meters.
+The selected Warren truss (design #1) consisted of nine joints and fifteen members, with an overall span of 12 meters and a height of 2.5 meters.
 
 The total pedestrian load of 30 kN was distributed equally between the two longitudinal trusses, resulting in a distributed load of 1.25 kN/m per truss. This distributed load was converted into equivalent concentrated loads based on the tributary length associated with each joint.
 
@@ -60,14 +61,14 @@ The method of joints was subsequently used to determine the internal axial force
 
 ## Material and Cross-Section Selection
 
-ASTM A36 structural steel was selected for its strength, stiffness, and suitability for structural applications.
+ASTM A36 structural steel was selected for its strength, stiffness, and suitability for structural applications along with being the foundation for much of the work we did in class. The material properties for this steel were obtained directly from the material properties table in the course textbook and used consistently throughout the structural analysis.
 
 The following material properties were used throughout the analysis:
 
 - Yield strength: 250 MPa
 - Ultimate tensile strength: 400 MPa
 - Elastic modulus: 200 GPa
-- Density: 7,860 kg/m³
+- Density: 7,860 kg/m^3
 
 Square hollow cross sections were selected to provide efficient material distribution and resistance to buckling.
 
@@ -77,7 +78,7 @@ A library of five cross sections was developed, with corresponding cross-section
 
 ## Iteration 1: Initial Design
 
-The initial design utilized a uniform square hollow cross section measuring 50 mm × 50 mm with a wall thickness of 2 mm for all structural members.
+The initial design utilized a uniform square hollow cross section measuring 50 mm x 50 mm with a wall thickness of 2 mm for all structural members.
 
 This provided a baseline design against which subsequent optimization efforts could be evaluated.
 
@@ -112,11 +113,10 @@ Additional unit-load analyses were performed to investigate vertical deflection 
 The optimization process achieved an approximately 38.9% reduction in structural mass compared to the initial uniform cross-section design.
 
 | Performance Metric | Initial Design | Final Design |
-|---|---|---|
-| Mass per Truss | 133.89 kg | 81.87 kg |
-| Minimum Yielding Factor of Safety | 10.67 | 5.52 |
-| Minimum Buckling Factor of Safety | 3.60 | 2.26 |
-| Midspan Deflection | 2.15 mm | 3.68 mm |
+| Mass per Truss | 133.89 kg -> 81.87 kg |
+| Minimum Yielding Factor of Safety | 10.67 -> 5.52 |
+| Minimum Buckling Factor of Safety | 3.60 -> 2.26 |
+| Midspan Deflection | 2.15 mm -> 3.68 mm |
 
 The reported final analysis indicates that significant material savings can be achieved while maintaining the prescribed yielding, buckling, and midspan deflection requirements, subject to verification of the final loading calculations.
 
@@ -128,7 +128,6 @@ Through conceptual design evaluation, static equilibrium analysis, material sele
 
 The project provided practical experience in applying principles of statics and mechanics of solids to an engineering design problem while utilizing spreadsheet-based calculations to facilitate structural optimization.
 
-The resulting design represents an idealized academic structural model rather than a construction-ready bridge.
 The resulting design represents an idealized academic structural model rather than a construction-ready bridge.
 
 
