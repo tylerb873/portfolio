@@ -133,7 +133,7 @@ The final member sizing guide identifies the selected cross-sectional dimensions
 
 ### Final Design - Cross Section and Elevation
 
-The final dimensioned drawings illustrate the cross section and elevation of the proposed Warren truss pedestrian bridge, communicating the overall geometry, structural configuration, and dimensions of the optimized design.
+The final dimensioned drawings illustrate the cross section and elevation of the proposed truss bridge:
 
 [View Final Dimensioned Drawings (PDF)](https://github.com/tylerb873/portfolio/blob/main/assets/images/Final%20Design%20-%20Elevation%20and%20Cross-Section.pdf)
 
