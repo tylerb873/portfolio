@@ -1,11 +1,12 @@
 ---
-Title: ENGRD 2020 - Pedestrian Truss Bridge Design and Optimization
-Description: Structural analysis and material optimization of a 12-meter steel pedestrian truss bridge spanning a gorge in Ithaca, NY.
-Technologies:
+title: ENGRD 2020 - Pedestrian Truss Bridge Design and Optimization
+description: Structural analysis and material optimization of a 12-meter steel pedestrian truss bridge spanning a gorge in Ithaca, NY.
+technologies:
   - Structural Analysis
   - Google Sheets
   - Engineering Design
   - Material Optimization
+featured: true
 ---
 
 ## Project Overview
@@ -136,6 +137,4 @@ The final dimensioned drawings illustrate the cross section and elevation of the
 
 ## Conclusion
 
-The optimized Warren truss provides a lightweight and efficient solution to the proposed pedestrian bridge design. Through strategic optimized member sizing, the structural mass was able to be reduced by approximately 38.9%, while the calculated factors of safety and midspan deflection remained well within the prescribed design requirements. The final design demonstrates an effective balance between structural strength, stability, and material efficiency.
-
-
+The optimized Warren truss provides a lightweight and efficient solution to the proposed pedestrian bridge design. Through strategic member sizing, the structural mass was reduced by approximately 38.9%. The final design demonstrates an effective balance between structural strength, stability, and material efficiency.
