@@ -1,6 +1,5 @@
 ---
-layout: project
-title: Pedestrian Truss Bridge Design and Optimization
+title: ENGRD 2020: Pedestrian Truss Bridge Design and Optimization
 description: Structural analysis and material optimization of a 12-meter steel pedestrian truss bridge spanning a gorge in Ithaca, NY.
 technologies:
   - Structural Analysis
@@ -119,15 +118,24 @@ The optimization process achieved an approximately 38.9% reduction in structural
 
 The reported final analysis indicates that significant material savings can be achieved while maintaining the prescribed yielding, buckling, and midspan deflection requirements, subject to verification of the final loading calculations.
 
+## Final Drawings and Member Sizing
+
+Following the structural analysis and cross-sectional optimization, a member sizing guide and final dimensioned drawings were developed to document the proposed bridge design.
+
+### Final Member Sizing Guide
+
+The final member sizing guide identifies the selected cross-sectional dimensions for each structural member based on the results of the optimization process.
+
+![Final Member Sizing Guide](../assets/images/final%20member%20sizing%20guide.png)
+
+### Final Design - Cross Section and Elevation
+
+The final dimensioned drawings illustrate the cross section and elevation of the proposed Warren truss pedestrian bridge, communicating the overall geometry, structural configuration, and dimensions of the optimized design.
+
+![Final Design - Cross Section and Elevation](../assets/images/final%20design%20-%20cross%20section%20and%20elevation.png)
+
 ## Conclusion
 
-This project demonstrated how structural analysis and iterative cross-sectional optimization can significantly reduce material usage while maintaining structural performance.
-
-Through conceptual design evaluation, static equilibrium analysis, material selection, buckling analysis, and virtual work, the mass of the longitudinal trusses was reduced by approximately 38.9%, representing a combined material savings of approximately 104 kg across both trusses.
-
-The project provided practical experience in applying principles of statics and mechanics of solids to an engineering design problem while utilizing spreadsheet-based calculations to facilitate structural optimization.
-
-The resulting design represents an idealized academic structural model rather than a construction-ready bridge.
-
+The optimized Warren truss provides a lightweight and efficient solution to the proposed pedestrian bridge design. Through strategic optimized member sizing, the structural mass was able to be reduced by approximately 38.9%, while the calculated factors of safety and midspan deflection remained well within the prescribed design requirements. The final design demonstrates an effective balance between structural strength, stability, and material efficiency.
 
 
