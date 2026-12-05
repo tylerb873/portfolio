@@ -44,7 +44,7 @@ Each configuration was evaluated based on its geometry, number of members and jo
 
 The Warren truss was ultimately selected because it required the fewest structural members and had the shortest total member length, providing the greatest initial potential for material savings.
 
-![Truss Configuration Comparison](../assets/images/truss-comparison.png)
+![Truss Comparison](../assets/images/Truss-comparison.png)
 
 ## Structural Analysis
 
@@ -52,13 +52,11 @@ The selected Warren truss consisted of nine joints and fifteen members, with an 
 
 The total pedestrian load of 30 kN was distributed equally between the two longitudinal trusses, resulting in a distributed load of 1.25 kN/m per truss. This distributed load was converted into equivalent concentrated loads at the lower joints based on their respective tributary lengths.
 
-![Truss Geometry and Loading](../assets/images/geometry-and-loading.png)
+![Member Forces](../assets/images/Member-forces.png)
 
 Using the equations of static equilibrium, the initial vertical support reactions were calculated to be 7.5 kN at each support.
 
 The method of joints was subsequently used to determine the internal axial forces in each member. These forces were used to calculate the minimum required cross-sectional areas and moments of inertia based on yielding and Euler buckling criteria.
-
-![Member Forces and Minimum Section Properties](../assets/images/member-forces.png)
 
 ## Material and Cross-Section Selection
 
