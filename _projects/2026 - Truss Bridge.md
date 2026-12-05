@@ -42,7 +42,7 @@ Three alternative truss configurations were considered: a Warren-like truss, a P
 
 Each configuration was evaluated based on its geometry, number of members and joints, static determinacy, and total member length.
 
-![Truss Configuration Comparison](../assets/images/Truss-comparison.png)
+![Truss Configuration Comparison](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Truss-comparison.png)
 
 The Warren truss was ultimately selected because it required the fewest structural members and joints and had the shortest total member length. This provided a promising starting point for minimizing material usage and calculation complexity.
 
@@ -52,7 +52,7 @@ The selected Warren truss (design #1) consisted of nine joints and fifteen membe
 
 The total pedestrian load of 30 kN was distributed equally between the two longitudinal trusses, resulting in a distributed load of 1.25 kN/m per truss. This distributed load was converted into equivalent concentrated loads based on the tributary length associated with each joint.
 
-![Truss Geometry and Joint Loading](../assets/images/Truss%20Geometry%20and%20Joint%20Loading.png)
+![Truss Geometry and Joint Loading](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Truss%20Geometry%20and%20Joint%20Loading.png)
 
 Using the equations of static equilibrium, the initial vertical support reactions were calculated to be 7.5 kN at each support.
 
@@ -73,7 +73,7 @@ Square hollow cross sections were selected to provide efficient material distrib
 
 A library of five cross sections was developed, with corresponding cross-sectional areas, moments of inertia, and masses per unit length calculated for use throughout the design process.
 
-![Cross-Section Library](../assets/images/Cross-section%20library.png)
+![Cross-Section Library](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Cross-section%20library.png)
 
 ## Iteration 1: Initial Design
 
@@ -83,7 +83,7 @@ This provided a baseline design against which subsequent optimization efforts co
 
 Each member was analyzed for axial stress, yielding, and, where applicable, Euler buckling. Vertical midspan deflection was calculated using the unit-load method of virtual work.
 
-![Initial Design Analysis](../assets/images/Iteration%201.png)
+![Initial Design Analysis](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Iteration%201.png)
 
 Although the initial design satisfied the preliminary structural requirements, the relatively high factors of safety indicated that substantial material savings were possible.
 
@@ -93,7 +93,7 @@ The second design iteration focused on reducing structural mass by assigning ind
 
 Smaller cross sections were generally assigned to tension members, while larger cross sections were retained for compression members to provide sufficient resistance to buckling.
 
-![Optimized Design Analysis](../assets/images/Iteration%202%20%28final%29.png)
+![Optimized Design Analysis](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Iteration%202%20%28final%29.png)
 
 Through this optimization process, the structural mass per truss was reduced from approximately 133.89 kg to 81.87 kg.
 
@@ -109,7 +109,7 @@ Additional unit-load analyses were performed to investigate vertical deflection 
 
 The optimization process achieved an approximately 38.9% reduction in structural mass compared to the initial uniform cross-section design.
 
-![Final Structural Analysis](../assets/images/Final.png)
+![Final Structural Analysis](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Final.png)
 
 | Performance Metric | Initial Design | Final Design |
 |---|---|---|
