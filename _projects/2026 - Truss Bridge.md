@@ -139,4 +139,4 @@ The final dimensioned drawings illustrate the cross section and elevation of the
 
 ## Conclusion
 
-The optimized Warren truss provides a lightweight and efficient solution to the proposed pedestrian bridge design. Through strategic member sizing, the structural mass was reduced by approximately 38.9%. The final design demonstrates an effective balance between structural strength, stability, and material efficiency.
+The optimized Warren truss provides a lightweight and efficient solution to the proposed pedestrian bridge design. Through strategic member sizing, the structural mass was reduced by approximately 38.9%. The final design demonstrates an solid balance between structural strength, stability, and material efficiency.
