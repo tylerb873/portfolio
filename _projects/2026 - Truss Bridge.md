@@ -16,11 +16,11 @@ This project was completed as part of ENGRD 2020: Statics and Mechanics of Solid
 ### Handwritten Engineering Calculations
 The entirety of this bridge was designed step by step in the document below. Explanations and implications of work was included in the GitHub for readability. Please refer to this document for more specifics. 
 
-[View Handwritten Calculations](https://github.com/tylerb873/portfolio/blob/main/assets/images/ENGRD%202020%20STATICS%20%2819%29.pdf)
+[View Handwritten Calculations](https://github.com/tylerb873/portfolio/blob/main/assets/images/ENGRD%202020%20STATICS%20(19).pdf)
 
 ### Spreadsheet Analysis
 
-[View Structural Analysis Spreadsheet (https://github.com/tylerb873/portfolio/blob/main/assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project%20Complete%20Spreadsheet.pdf)
+[View Structural Analysis Spreadsheet](https://github.com/tylerb873/portfolio/blob/main/assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project%20Complete%20Spreadsheet.pdf)
 
 ## Design Requirements
 
