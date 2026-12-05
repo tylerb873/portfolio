@@ -89,7 +89,7 @@ The initial design utilized a uniform square hollow cross section measuring 50 m
 
 This provided a baseline design against which subsequent optimization efforts could be evaluated.
 
-Each member was analyzed for axial stress, yielding, and, where applicable, Euler buckling. Vertical midspan deflection was calculated using the unit-load method of virtual work.
+Each member was analyzed for axial stress, yielding, and, where applicable, Euler buckling. Vertical midspan deflection was calculated using the unit-load method of virtual work. Below is a sample of those calculations. 
 
 ![Unit-Load Method Calculations](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Unit%20method%20of%20joints.png)
 
