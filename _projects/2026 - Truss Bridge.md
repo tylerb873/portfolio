@@ -40,6 +40,10 @@ The bridge was modeled as two identical longitudinal, planar, pin-jointed trusse
 
 Three alternative truss configurations were considered: a Warren-like truss, a Pratt-like truss, and a Bailey-inspired truss (Modern Structures shout out).
 
+![Initial Truss Design Sketches](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Truss%20comparison.png)
+
+*Initial conceptual sketches of the three proposed truss configurations.*
+
 Each configuration was evaluated based on its geometry, number of members and joints, static determinacy, and total member length.
 
 ![Truss Configuration Comparison]({{ '/assets/images/Truss-comparison.png' | relative_url }})
@@ -57,6 +61,10 @@ The total pedestrian load of 30 kN was distributed equally between the two longi
 Using the equations of static equilibrium, the initial vertical support reactions were calculated to be 7.5 kN at each support.
 
 The method of joints was subsequently used to determine the internal axial forces in each member. These forces were used to calculate the minimum required cross-sectional areas and moments of inertia based on yielding and Euler buckling criteria.
+
+![Sample Method of Joints Calculations](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Sample%20method%20of%20joints.png)
+
+*Sample handwritten member-force calculations using the method of joints.*
 
 ## Material and Cross-Section Selection
 
@@ -82,6 +90,8 @@ The initial design utilized a uniform square hollow cross section measuring 50 m
 This provided a baseline design against which subsequent optimization efforts could be evaluated.
 
 Each member was analyzed for axial stress, yielding, and, where applicable, Euler buckling. Vertical midspan deflection was calculated using the unit-load method of virtual work.
+
+![Unit-Load Method Calculations](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Unit%20method%20of%20joints.png)
 
 ![Initial Design Analysis](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Iteration%201.png)
 
