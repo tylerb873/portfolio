@@ -16,11 +16,12 @@ This project was completed as part of ENGRD 2020: Statics and Mechanics of Solid
 ### Handwritten Engineering Calculations
 The entirety of this bridge was designed step by step in the document below. Explanations and implications of work was included in the GitHub for readability. Please refer to this document for more specifics. 
 
-[View Handwritten Calculations](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/ENGRD%202020%20STATICS%20%2819%29.pdf)
+[View Handwritten Calculations](https://github.com/tylerb873/portfolio/blob/main/assets/images/ENGRD%202020%20STATICS%20%2819%29.pdf)
 
 ### Spreadsheet Analysis
 
-[View Structural Analysis Spreadsheet](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project%20Complete%20Spreadsheet.pdf)
+[View Structural Analysis Spreadsheet (https://github.com/tylerb873/portfolio/blob/main/assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project%20Complete%20Spreadsheet.pdf)
+
 ## Design Requirements
 
 The bridge was designed according to the following specifications:
@@ -134,7 +135,7 @@ The final member sizing guide identifies the selected cross-sectional dimensions
 
 The final dimensioned drawings illustrate the cross section and elevation of the proposed Warren truss pedestrian bridge, communicating the overall geometry, structural configuration, and dimensions of the optimized design.
 
-[View Final Dimensioned Drawings (PDF)](https://raw.githubusercontent.com/tylerb873/portfolio/main/assets/images/Final%20Design%20-%20Elevation%20and%20Cross-Section.pdf)
+[View Final Dimensioned Drawings (PDF)](https://github.com/tylerb873/portfolio/blob/main/assets/images/Final%20Design%20-%20Elevation%20and%20Cross-Section.pdf)
 
 ## Conclusion
 
