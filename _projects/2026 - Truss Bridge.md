@@ -7,7 +7,6 @@ technologies:
   - Google Sheets
   - Engineering Design
   - Material Optimization
-featured: true
 ---
 
 ## Project Overview
