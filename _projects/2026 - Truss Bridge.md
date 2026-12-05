@@ -20,12 +20,11 @@ This project was completed as part of ENGRD 2020: Statics and Mechanics of Solid
 
 ### Handwritten Engineering Calculations
 
-[View Handwritten Calculations]({{ site.baseurl }}/assets/images/ENGRD%202020%20STATICS%20%2819%29.pdf)
+[View Handwritten Calculations](../assets/images/ENGRD%202020%20STATICS%20%2819%29.pdf)
 
 ### Spreadsheet Analysis
 
-[View Structural Analysis Spreadsheet]({{ site.baseurl }}/assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project.pdf)
-
+[View Structural Analysis Spreadsheet](../assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project.pdf)
 
 ## Conceptual Design and Truss Selection
 
