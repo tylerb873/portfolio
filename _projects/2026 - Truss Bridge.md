@@ -104,8 +104,6 @@ The final analysis was developed to account for the additional loading associate
 
 Additional unit-load analyses were performed to investigate vertical deflection at other joints throughout the structure.
 
-![Final Structural Analysis](../assets/images/Final%20Design.png)
-
 ## Results and Design Comparison
 
 The optimization process achieved an approximately 38.9% reduction in structural mass compared to the initial uniform cross-section design.
@@ -126,13 +124,13 @@ Following the structural analysis and cross-sectional optimization, a member siz
 
 The final member sizing guide identifies the selected cross-sectional dimensions for each structural member based on the results of the optimization process.
 
-![Final Member Sizing Guide](../assets/images/final%20member%20sizing%20guide.png)
+![Member Sizing Guide](../assets/images/Sizing-guide.png)
 
 ### Final Design - Cross Section and Elevation
 
 The final dimensioned drawings illustrate the cross section and elevation of the proposed Warren truss pedestrian bridge, communicating the overall geometry, structural configuration, and dimensions of the optimized design.
 
-![Final Design - Cross Section and Elevation](../assets/images/final%20design%20-%20cross%20section%20and%20elevation.png)
+![Final Dimensioned Drawings](../assets/images/Final-drawings.png)
 
 ## Conclusion
 
