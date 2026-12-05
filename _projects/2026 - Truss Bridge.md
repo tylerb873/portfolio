@@ -42,7 +42,7 @@ Three alternative truss configurations were considered: a Warren-like truss, a P
 
 Each configuration was evaluated based on its geometry, number of members and joints, static determinacy, and total member length.
 
-![Truss Configuration Comparison](../assets/images/Truss-comparison.png)
+![Truss Geometry and Joint Loading](../assets/images/Truss%20Geometry%20and%20Joint%20Loading.png)
 
 The Warren truss was ultimately selected because it required the fewest structural members and joints and had the shortest total member length. This provided a promising starting point for minimizing material usage and calculation complexity.
 
