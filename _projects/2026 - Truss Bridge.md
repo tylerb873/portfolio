@@ -20,7 +20,7 @@ The entirety of this bridge was designed step by step in the document below. Exp
 
 ### Spreadsheet Analysis
 
-[View Structural Analysis Spreadsheet](../assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project.pdf)
+[View Structural Analysis Spreadsheet](../assets/images/ENGRD%202020%20Bridge%20Portfolio%20Project%20Complete%20Spreadsheet.pdf)
 
 ## Design Requirements
 
@@ -93,7 +93,7 @@ The second design iteration focused on reducing structural mass by assigning ind
 
 Smaller cross sections were generally assigned to tension members, while larger cross sections were retained for compression members to provide sufficient resistance to buckling.
 
-![Optimized Design Analysis](../assets/images/Iteration%202.png)
+![Optimized Design Analysis](../assets/images/Iteration%202%20%28final%29.png)
 
 Through this optimization process, the structural mass per truss was reduced from approximately 133.89 kg to 81.87 kg.
 
@@ -108,6 +108,8 @@ Additional unit-load analyses were performed to investigate vertical deflection 
 ## Results and Design Comparison
 
 The optimization process achieved an approximately 38.9% reduction in structural mass compared to the initial uniform cross-section design.
+
+![Final Structural Analysis](../assets/images/Final.png)
 
 | Performance Metric | Initial Design | Final Design |
 |---|---|---|
