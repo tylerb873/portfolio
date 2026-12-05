@@ -7,32 +7,11 @@ technologies:
   - Engineering Design
   - Material Optimization
 featured: true
-image: /assets/images/Final Member Sizing Guide.png
-imagealt: Optimized Warren truss bridge and member sizing guide
 ---
 
 ## Project Overview
 
 This project was completed as part of ENGRD 2020: Statics and Mechanics of Solids. The purpose was to design a lightweight pedestrian bridge that satisfies prescribed structural strength, stability, and serviceability requirements while minimizing material usage.
-
-<div style="display:flex; flex-wrap:wrap; gap:12px; margin:25px 0;">
-
-  <div style="flex:1; min-width:140px; background:#f3f4f6; border-top:4px solid #B31B1B; padding:18px; color:#222;">
-    <strong style="font-size:28px;">38.9%</strong><br>
-    Mass Reduction
-  </div>
-
-  <div style="flex:1; min-width:140px; background:#f3f4f6; border-top:4px solid #B31B1B; padding:18px; color:#222;">
-    <strong style="font-size:28px;">2.26</strong><br>
-    Minimum Factor of Safety
-  </div>
-
-  <div style="flex:1; min-width:140px; background:#f3f4f6; border-top:4px solid #B31B1B; padding:18px; color:#222;">
-    <strong style="font-size:28px;">3.68 mm</strong><br>
-    Midspan Deflection
-  </div>
-
-</div>
 
 ### Handwritten Engineering Calculations
 The entirety of this bridge was designed step by step in the document below. Explanations and implications of work was included in the GitHub for readability. Please refer to this document for more specifics. 
