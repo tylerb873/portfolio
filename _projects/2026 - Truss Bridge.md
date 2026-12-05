@@ -116,7 +116,7 @@ The optimization process achieved an approximately 38.9% reduction in structural
 | Midspan Deflection | 2.15 mm | 3.68 mm |
 
 
-The reported final analysis indicates that significant material savings can be achieved while maintaining the prescribed yielding, buckling, and midspan deflection requirements, subject to verification of the final loading calculations.
+The reported final analysis indicates that significant material savings can be achieved while comfortably maintaining the prescribed yielding, buckling, and midspan deflection requirements.
 
 ## Final Drawings and Member Sizing
 
