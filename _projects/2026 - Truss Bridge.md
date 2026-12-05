@@ -108,12 +108,13 @@ Additional unit-load analyses were performed to investigate vertical deflection 
 
 The optimization process achieved an approximately 38.9% reduction in structural mass compared to the initial uniform cross-section design.
 
----
-| Mass per Truss | 133.89 kg -> 81.87 kg |
-| Minimum Yielding Factor of Safety | 10.67 -> 5.52 |
-| Minimum Buckling Factor of Safety | 3.60 -> 2.26 |
-| Midspan Deflection | 2.15 mm -> 3.68 mm |
----
+| Performance Metric | Initial Design | Final Design |
+|---|---|---|
+| Mass per Truss | 133.89 kg | 81.87 kg |
+| Minimum Yielding Factor of Safety | 10.67 | 5.52 |
+| Minimum Buckling Factor of Safety | 3.60 | 2.26 |
+| Midspan Deflection | 2.15 mm | 3.68 mm |
+
 
 The reported final analysis indicates that significant material savings can be achieved while maintaining the prescribed yielding, buckling, and midspan deflection requirements, subject to verification of the final loading calculations.
 
